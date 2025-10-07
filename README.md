@@ -23,7 +23,7 @@ Open Report Parser Version 0 Alpha 5 (0-α5) is an [Anomaly \<Codebase\>](https:
 ```
 apt-get install libfile-mimeinfo-perl libmail-imapclient-perl libmime-tools-perl libxml-simple-perl \
 libio-socket-inet6-perl libio-socket-ip-perl libperlio-gzip-perl \
-libmail-mbox-messageparser-perl libwww-perl unzip
+libmail-mbox-messageparser-perl libjson-perl libwww-perl unzip
 ```
 
 - For MySQL: `libdbd-mysql-perl`
@@ -93,7 +93,7 @@ git clone https://github.com/userjack6880/Open-Report-Parser.git
 
 Optionally, a [zip file of the latest release](https://github.com/userjack6880/Open-Report-Parser/releases) can be downloaded.
 
-Rename `repoart-parser.conf.pub` to `report-parser.conf` and edit the configuration for your environment (see the next section on **Configuration Options** for details). Finally, some condierations need to be taken in account due to limitations in stock configurations of MySQL/MariaSQL on some distros, it may be necessary to add the following to your configuration (i.e. in /etc/mysql/mariadb.conf.d/50-server.cnf):
+Rename `repoart-parser.conf.pub` to `report-parser.conf` and edit the configuration for your environment (see the next section on **Configuration Options** for details). Finally, some considerations need to be taken in account due to limitations in stock configurations of MySQL/MariaDB on some distros, it may be necessary to add the following to your configuration (i.e. in /etc/mysql/mariadb.conf.d/50-server.cnf):
 
 ```
 innodb_large_prefix	= on
