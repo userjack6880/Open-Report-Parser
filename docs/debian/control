@@ -1,0 +1,22 @@
+Section: perl
+Priority: optional
+Standards-Version: 4.5.1
+
+Package: open-report-parser-deps-mysql
+Version: 0.1
+Maintainer: Christian Weiske <cweiske@cweiske.de>
+Depends:
+ libdbd-mysql-perl,
+ libfile-mimeinfo-perl,
+ libio-socket-inet6-perl,
+ libio-socket-ip-perl,
+ libperlio-gzip-perl,
+ libjson-perl,
+ libmail-imapclient-perl,
+ libmail-mbox-messageparser-perl,
+ libmime-tools-perl,
+ libwww-perl,
+ libxml-simple-perl,
+ unzip
+Architecture: all
+Description: Fake package - Installs dependencies for Open-Report-Parser

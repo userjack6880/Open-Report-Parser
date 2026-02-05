@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Thu, 05 Feb 2026 07:45:17 +0000
+Source: open-report-parser-deps-mysql
+Binary: open-report-parser-deps-mysql
+Architecture: all
+Version: 0.1
+Distribution: unstable
+Urgency: low
+Maintainer: Christian Weiske <cweiske@cweiske.de>
+Changed-By: Christian Weiske <cweiske@cweiske.de>
+Description:
+ open-report-parser-deps-mysql - Fake package - Installs dependencies for Open-Report-Parser
+Changes:
+ open-report-parser-deps-mysql (0.1) unstable; urgency=low
+ .
+   * First version
+Checksums-Sha1:
+ a817f44bb26928fbdf43d8d2eeae2d567b1544a2 2384 open-report-parser-deps-mysql_0.1_all.deb
+ 3d513913528123de588dc981cb27b99bf1665c78 5063 open-report-parser-deps-mysql_0.1_amd64.buildinfo
+Checksums-Sha256:
+ 540a0bbcb52ff1637f80720a939a9eeba8f5633c6da06acfd1c90b837916b071 2384 open-report-parser-deps-mysql_0.1_all.deb
+ 16ca98dd89f4de60498eb78bfcd4261443cf7d5e07e667cd59752f9d48cc1f75 5063 open-report-parser-deps-mysql_0.1_amd64.buildinfo
+Files:
+ 4823e3010f8ab29a033327fa3e01773c 2384 perl optional open-report-parser-deps-mysql_0.1_all.deb
+ bcd62c309b739980ed6ae9fcc74519c8 5063 perl optional open-report-parser-deps-mysql_0.1_amd64.buildinfo
