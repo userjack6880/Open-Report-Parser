@@ -1002,7 +1002,7 @@ sub storeXMLInDatabase {
     $policy_aspf  = $xml->{'policy_published'}->{'aspf'};
     $policy_p     = $xml->{'policy_published'}->{'p'};
     $policy_sp    = $xml->{'policy_published'}->{'sp'};
-    $policy_pct   = $xml->{'policy_published'}->{'pct'};
+    $policy_pct   = $xml->{'policy_published'}->{'pct'} // 100;
   } 
   else {
     $domain       = $xml->{'policy_published'}[0]->{'domain'};
@@ -1010,7 +1010,7 @@ sub storeXMLInDatabase {
     $policy_aspf  = $xml->{'policy_published'}[0]->{'aspf'};
     $policy_p     = $xml->{'policy_published'}[0]->{'p'};
     $policy_sp    = $xml->{'policy_published'}[0]->{'sp'};
-    $policy_pct   = $xml->{'policy_published'}[0]->{'pct'};
+    $policy_pct   = $xml->{'policy_published'}[0]->{'pct'} // 100;
   }
 
   my $record = $xml->{'record'};
